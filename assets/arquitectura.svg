@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="226" viewBox="0 0 880 226" role="img" aria-label="Arquitectura de un agente: cliente, gateway, orquestador, que usa un LLM, herramientas MCP y una cola RabbitMQ">
+<title>Arquitectura de un agente: cliente, gateway, orquestador, que usa un LLM, herramientas MCP y una cola RabbitMQ</title>
+<style>
+text{font-family:'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+
+@media (prefers-reduced-motion: reduce){.blink,.grow{animation:none}}
+</style>
+<rect x="0.5" y="0.5" width="879" height="225" rx="8" fill="#0a0c10" stroke="#232838"/>
+<g transform="translate(16 16)">
+<rect x="0.5" y="36.5" width="139" height="59" rx="6" fill="#151a24" stroke="#232838"/>
+<text x="14" y="61" font-size="14" font-weight="700" fill="#f2f4f9">Cliente</text>
+<text x="14" y="81" font-size="11" fill="#8a93a8">chat · API · job</text>
+<path d="M144 66h22M161 61l5 5-5 5" stroke="#8a93a8" stroke-width="1.5" fill="none"/>
+<rect x="174.5" y="36.5" width="199" height="59" rx="6" fill="#151a24" stroke="#232838"/>
+<text x="188" y="61" font-size="14" font-weight="700" fill="#f2f4f9">Gateway</text>
+<text x="188" y="81" font-size="11" fill="#8a93a8">FastAPI · auth · límites</text>
+<path d="M378 66h22M395 61l5 5-5 5" stroke="#8a93a8" stroke-width="1.5" fill="none"/>
+<rect x="404.5" y="36.5" width="159" height="59" rx="6" fill="#151a24" stroke="#8f7bff"/>
+<text x="418" y="61" font-size="14" font-weight="700" fill="#8f7bff">Orquestador</text>
+<text x="418" y="81" font-size="11" fill="#8a93a8">agente · tool use</text>
+<path d="M568 66h22M585 61l5 5-5 5" stroke="#8a93a8" stroke-width="1.5" fill="none"/>
+<rect x="590.5" y="8.5" width="226" height="31" rx="6" fill="none" stroke="#232838"/>
+<text x="604" y="28" font-size="12"><tspan fill="#8f7bff">LLM</tspan><tspan fill="#c7cddb"> · modelo</tspan></text>
+<rect x="590.5" y="50.5" width="226" height="31" rx="6" fill="none" stroke="#232838"/>
+<text x="604" y="70" font-size="12"><tspan fill="#3aa6ff">MCP</tspan><tspan fill="#c7cddb"> · herramientas</tspan></text>
+<rect x="590.5" y="92.5" width="226" height="31" rx="6" fill="none" stroke="#232838"/>
+<text x="604" y="112" font-size="12"><tspan fill="#ffa94d">Cola</tspan><tspan fill="#c7cddb"> · RabbitMQ</tspan></text>
+<line x1="0" y1="140" x2="848" y2="140" stroke="#232838" stroke-dasharray="4 4"/>
+<text x="0" y="164" font-size="12" fill="#8a93a8">jobs largos: <tspan fill="#c7cddb">pendiente → procesando → completado / fallido</tspan></text>
+<text x="0" y="186" font-size="12" fill="#8a93a8">reintentos · dead-letter queue · trazas por llamada al modelo</text>
+</g>
+</svg>

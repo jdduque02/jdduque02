@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="36" viewBox="0 0 880 36" role="img" aria-label="$ cat stack.yml">
+<title>$ cat stack.yml</title>
+<style>
+text{font-family:'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+
+@media (prefers-reduced-motion: reduce){.blink,.grow{animation:none}}
+</style>
+<rect x="0.5" y="0.5" width="879" height="35" rx="6" fill="#10131a" stroke="#232838"/>
+<text x="16" y="23" font-size="14"><tspan fill="#3ddc84">$ </tspan><tspan fill="#f2f4f9">cat stack.yml</tspan></text>
+</svg>

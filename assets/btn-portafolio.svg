@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="44" viewBox="0 0 164 44" role="img" aria-label="Ver portafolio">
+<title>Ver portafolio</title>
+<style>
+text{font-family:'JetBrains Mono','Fira Code',ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono',monospace}
+
+@media (prefers-reduced-motion: reduce){.blink,.grow{animation:none}}
+</style>
+<rect x="0.5" y="0.5" width="163" height="43" rx="6" fill="#10131a" stroke="#232838"/>
+<text x="82" y="27" font-size="14" fill="#f2f4f9" text-anchor="middle">Ver portafolio</text>
+</svg>
